@@ -6,7 +6,7 @@ public class DataHandler {
 
     private final ReentrantLock lock = new ReentrantLock();
 
-    public synchronized int modify(int num) {
+    public int modify(int num) {
         lock.lock();
         try {
             num = num * 3;
